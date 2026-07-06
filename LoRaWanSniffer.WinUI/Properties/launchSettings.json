@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "LoRaWanSniffer.WinUI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "LoRaWanSniffer.WinUI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
